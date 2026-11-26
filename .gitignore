@@ -1,0 +1,11 @@
+# executaveis e objetos gerados na compilacao
+*.exe
+*.o
+agenda
+
+# dados locais da agenda
+contatos.txt
+
+# arquivos do Dev-C++ gerados automaticamente
+Makefile.win
+*.layout
